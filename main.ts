@@ -38,7 +38,7 @@ basic.forever(function () {
         basic.showString("E")
     } else if (南を向いているか(方角) == 1) {
         basic.showString("S")
-    } else if (西を向いているか(1) == 方角) {
+    } else if (西を向いているか(方角) == 1) {
         basic.showString("W")
     } else {
         basic.clearScreen()
